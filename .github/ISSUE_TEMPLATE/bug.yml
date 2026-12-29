@@ -1,0 +1,18 @@
+name: Bug
+description: It does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Remove host names, logins, tokens and other private data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and what you expected
+      description: Language, a few lines of code and a screenshot
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Theme and VS Code versions
